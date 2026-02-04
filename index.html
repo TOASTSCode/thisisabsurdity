@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ABSURD GAME</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="game">
+  <!-- SIDEBAR -->
+  <aside id="sidebar">
+    <h2>Stats</h2>
+    <ul id="stats">
+      <li>Confidence: <span id="confidence">0</span></li>
+      <li>Regret: <span id="regret">0</span></li>
+      <li>Beans: <span id="beans">0</span></li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main id="main">
+    <nav id="tabs">
+      <button data-tab="home">Home</button>
+      <button data-tab="actions">Actions</button>
+      <button data-tab="bureaucracy">Bureaucracy</button>
+    </nav>
+
+    <section class="tab active" id="home">
+      <h1>Welcome</h1>
+      <p>This game does not know why it exists.</p>
+    </section>
+
+    <section class="tab" id="actions">
+      <h1>Actions</h1>
+      <button onclick="doSomething()">Do Something</button>
+      <button onclick="addBean()">Acquire Bean</button>
+    </section>
+
+    <section class="tab" id="bureaucracy">
+      <h1>Bureaucracy</h1>
+      <button onclick="submitForm()">Submit Form</button>
+      <p id="forms">Forms submitted: 0</p>
+    </section>
+  </main>
+</div>
+
+<script src="script.js"><
